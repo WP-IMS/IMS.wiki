@@ -7,4 +7,12 @@
  
 **TOC**: Plan to create a TOC for references to different topics on the IMS project docuemntation.
 
+**Table of Contents**  
+Servers hosting the IMS sites:  
+Rfi server:
+jfk server:
+us server:
+uk server:
+
+
 
